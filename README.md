@@ -4,7 +4,7 @@ I led end-to-end delivery of the benchmark runner for
 [Trace-Bench](https://github.com/AgentOpt/Trace-Bench), an open-source
 framework for evaluating Large Language Models as optimization algorithms.
 
-This engagement was delivered as freelance work for **Xavier Daull (AgentOpt)**
+This engagement was delivered as freelance work for the **AgentOpt team**
 over a 4-milestone scope. Code commits were made through a company-managed
 GitHub account: [@guru-code-expert](https://github.com/guru-code-expert).
 This repository documents my contributions under my own name.
